@@ -1,0 +1,146 @@
+/* App Layout Styles */
+#root {
+	width: 100vw;
+	min-height: 100vh;
+	margin: 0;
+	padding: 0;
+	overflow-x: hidden;
+	overflow-y: auto;
+}
+
+.app {
+	width: 100%;
+	min-height: 100vh;
+	display: flex;
+	flex-direction: column;
+	font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
+	background-color: #f9fafb;
+}
+
+.app-header {
+	background-color: #ffffff;
+	border-bottom: 1px solid #e5e7eb;
+	padding: 1.5rem 2rem;
+	text-align: center;
+	flex-shrink: 0;
+}
+
+.app-header h1 {
+	margin: 0 0 0.5rem 0;
+	font-size: 2rem;
+	font-weight: 700;
+	color: #111827;
+}
+
+.app-header p {
+	margin: 0;
+	font-size: 1rem;
+	color: #6b7280;
+}
+
+.app-status {
+	margin-top: 1rem;
+}
+
+.status-indicator {
+	padding: 0.5rem 1rem;
+	border-radius: 6px;
+	font-size: 0.875rem;
+	font-weight: 500;
+	display: inline-block;
+}
+
+.status-indicator.loading {
+	background-color: #dbeafe;
+	color: #1e40af;
+	border: 1px solid #93c5fd;
+}
+
+.status-indicator.error {
+	background-color: #fee2e2;
+	color: #dc2626;
+	border: 1px solid #fca5a5;
+}
+
+.status-indicator.success {
+	background-color: #ecfdf5;
+	color: #059669;
+	border: 1px solid #86efac;
+}
+
+.app-main {
+	flex: 1;
+	padding: 1rem;
+	overflow: visible;
+}
+
+.demo-calendar {
+	width: 100%;
+	height: 1080px; /* Fixed height instead of 100% to allow other content */
+	background-color: #ffffff;
+	border-radius: 8px;
+	box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1), 0 1px 2px rgba(0, 0, 0, 0.06);
+	overflow: hidden;
+	transition: opacity 0.2s ease;
+}
+
+.demo-calendar.loading {
+	opacity: 0.7;
+	pointer-events: none;
+}
+
+/* Mock data and footer styles */
+.mock-data {
+	background-color: #ffffff;
+	border: 2px solid #3b82f6;
+	border-radius: 8px;
+	padding: 1rem;
+	margin: 1rem;
+	text-align: center;
+}
+
+.mock-data span {
+	display: block;
+	font-weight: bold;
+	color: #1e40af;
+	margin-bottom: 0.5rem;
+}
+
+.mock-data p {
+	color: #374151;
+	margin: 0;
+}
+
+footer {
+	background-color: #1f2937;
+	color: #ffffff;
+	text-align: center;
+	padding: 2rem;
+	margin-top: 2rem;
+}
+
+footer p {
+	margin: 0;
+	font-size: 0.875rem;
+}
+
+/* Task styles are handled in DHSTaskCalendarView.css */
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+	.app-header {
+		padding: 1rem;
+	}
+
+	.app-header h1 {
+		font-size: 1.5rem;
+	}
+
+	.app-header p {
+		font-size: 0.875rem;
+	}
+
+	.app-main {
+		padding: 0.5rem;
+	}
+}

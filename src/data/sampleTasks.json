@@ -1,0 +1,137 @@
+{
+	"tasks": [
+		{
+			"id": "T001",
+			"title": "Review PR #234",
+			"date": "2025-09-25",
+			"category": "development",
+			"metadata": "High Priority"
+		},
+		{
+			"id": "T002",
+			"title": "Team Standup",
+			"date": "2025-09-25",
+			"category": "meeting",
+			"metadata": "9:00 AM"
+		},
+		{
+			"id": "T008",
+			"title": "Update Dependencies",
+			"date": "2025-09-25",
+			"category": "development",
+			"metadata": "Security patches"
+		},
+		{
+			"id": "T009",
+			"title": "Design Review",
+			"date": "2025-09-25",
+			"category": "meeting",
+			"metadata": "11:30 AM"
+		},
+		{
+			"id": "T010",
+			"title": "Fix CSS Issues",
+			"date": "2025-09-25",
+			"category": "bugfix",
+			"metadata": "Mobile responsive"
+		},
+		{
+			"id": "T011",
+			"title": "Database Backup",
+			"date": "2025-09-25",
+			"category": "deployment",
+			"metadata": "Weekly backup"
+		},
+		{
+			"id": "T012",
+			"title": "Write Test Cases",
+			"date": "2025-09-25",
+			"category": "development",
+			"metadata": "Unit tests"
+		},
+		{
+			"id": "T013",
+			"title": "Performance Audit",
+			"date": "2025-09-25",
+			"category": "development",
+			"metadata": "Core Web Vitals"
+		},
+		{
+			"id": "T003",
+			"title": "Write Documentation",
+			"date": "2025-09-26",
+			"category": "documentation",
+			"metadata": "API Docs"
+		},
+		{
+			"id": "T004",
+			"title": "Deploy to Production",
+			"date": "2025-09-27",
+			"category": "deployment",
+			"metadata": "v2.1.0"
+		},
+		{
+			"id": "T005",
+			"title": "Client Meeting",
+			"date": "2025-09-28",
+			"category": "meeting",
+			"metadata": "2:00 PM - Zoom"
+		},
+		{
+			"id": "T006",
+			"title": "Bug Fix - Login Issue",
+			"date": "2025-09-28",
+			"category": "bugfix",
+			"metadata": "Critical"
+		},
+		{
+			"id": "T014",
+			"title": "User Research Call",
+			"date": "2025-09-28",
+			"category": "meeting",
+			"metadata": "10:00 AM"
+		},
+		{
+			"id": "T015",
+			"title": "Update User Guide",
+			"date": "2025-09-28",
+			"category": "documentation",
+			"metadata": "New features"
+		},
+		{
+			"id": "T016",
+			"title": "Server Monitoring",
+			"date": "2025-09-28",
+			"category": "deployment",
+			"metadata": "Check metrics"
+		},
+		{
+			"id": "T017",
+			"title": "Code Cleanup",
+			"date": "2025-09-28",
+			"category": "development",
+			"metadata": "Remove dead code"
+		},
+		{
+			"id": "T018",
+			"title": "Security Review",
+			"date": "2025-09-28",
+			"category": "development",
+			"metadata": "Vulnerability scan"
+		},
+		{
+			"id": "T007",
+			"title": "Code Review",
+			"date": "2025-09-30",
+			"category": "development",
+			"metadata": "Frontend changes"
+		}
+	],
+	"categoryColors": {
+		"development": "#3b82f6",
+		"meeting": "#10b981",
+		"documentation": "#f59e0b",
+		"deployment": "#ef4444",
+		"bugfix": "#8b5cf6"
+	}
+}
